@@ -1,0 +1,8 @@
+matricula,nombre,grupo,materia,turno,parcial1,parcial2,parcial3,tareas,asistencias,promedio,estado,rendimiento,beca,observaciones,fecha
+100001,Ana Lopez,1A,Programacion,Matutino,9.2,8.8,9.5,19,10,9.32,APROBADO,Excelente,Si,Buen desempeno general.,31/05/2026 18:34
+100002,Carlos Perez,1A,Programacion,Matutino,5.5,6,6.4,14,8,6.38,APROBADO,Suficiente,No,Debe reforzar ejercicios practicos.,31/05/2026 18:34
+110017,Eva Navarro,3A,Ingles,Matutino,10,2,10,0,10,6.13,APROBADO,Suficiente,Si,,31/05/2026 18:15
+100003,Mariana Ruiz,2B,Matematicas,Vespertino,7.8,8.1,8.5,17,9,8.29,APROBADO,Bueno,No,Participacion constante.,31/05/2026 18:34
+111023,Meredid Sariñana,2A,Ingles,Matutino,0,0,0,0,0,0,REPROBADO,Insuficiente,Si,el alumno presenta buena conducta durante su ciclo escolar,31/05/2026 18:31
+111287,juliana covarrubias,2A,Matematicas,Matutino,5,5,6,5,10,5.23,REPROBADO,Insuficiente,Si,,31/05/2026 18:36
+111208,kimberly treto,3B,Quimica,Vespertino,10,10,10,6,0,7.6,APROBADO,Bueno,Si,,31/05/2026 18:28
